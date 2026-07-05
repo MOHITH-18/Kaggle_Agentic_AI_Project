@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+node_modules/
+dist/
+storage/pipeline_output/*
+storage/papers/*
+storage/lancedb/*
+storage/logs/*
+!storage/pipeline_output/.gitkeep
+!storage/papers/.gitkeep
+!storage/lancedb/.gitkeep
+!storage/logs/.gitkeep
